@@ -1,8 +1,9 @@
-# Build transcript (summary)
+# How this entry was built
 
-- Read bounty brief: one line, at most 280 characters, written to /output/entry.txt.
-- Drafted for a specific comic image and a twist in the final clause; checked character count in code.
-- Implemented dependency-free main.ts, ran it locally, verified entry.txt contents and length.
-- No entry fee, no external assets.
-
-- Revision (second pass, 2026-12-20): sharpened the confession to a clock-out twist — "Confession: I don't die at 9pm, I clock out — you microwave popcorn at my face, stream in 4K, then blame me for your cousin's haunted laptop." (141/280 chars) — and added a newline check to the gate guard; re-ran locally and verified entry.txt.
+- Brief: one line, one sentence, at most 280 characters, in `/output/entry.txt`.
+- Angle: the router is not failing at 9pm, it is clocking out on purpose,
+  with the microwave popcorn and the cousin's haunted laptop as its evidence.
+- First version wrote the line with guards for emptiness, newlines and length.
+- Revision added a single-sentence guard and a closing-full-stop check, then
+  the program was run locally and the written file inspected.
+- Free entry throughout: no fee, no stake, no external assets.
